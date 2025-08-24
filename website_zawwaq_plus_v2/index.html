@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ذوّاق بلس | تجربة طعام استثنائية</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Experimental Site Banner -->
+    <div class="experimental-banner">
+        <p><strong>ملاحظة:</strong> هذا الموقع هو تصميم تجريبي لغرض العرض فقط.</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span>D+</span> <span>ذوّاق بلس</span>
+            </a>
+            <ul class="nav-links" id="nav-links-ar">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#why">المزايا</a></li>
+                <li><a href="#restaurants">للمطاعم</a></li>
+                <li><a href="#how">كيف يعمل</a></li>
+                <li><a href="#faq">الأسئلة</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+            <ul class="nav-links" id="nav-links-en" style="display: none;">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#why">Features</a></li>
+                <li><a href="#restaurants">For Restaurants</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#" class="btn btn-outline" id="btn-download">حمّل التطبيق</a>
+                <button class="lang-toggle" id="lang-toggle" aria-label="Toggle Language">
+                    <i class="fas fa-globe"></i> <span id="lang-text">English</span>
+                </button>
+            </div>
+            <div class="menu-toggle" id="menu-toggle" aria-label="Open Menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobile-menu"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container" data-aos="fade-up">
+            <h1 id="hero-title">احجز طاولتك بسهولة مع ذوّاق بلس</h1>
+            <p id="hero-subtitle">اكتشف أفضل المطاعم والمقاهي واحجز طاولتك بضغطة واحدة. استمتع بتجربة طعام لا تُنسى مع عائلتك وأصدقائك دون انتظار أو قلق من عدم توفر الأماكن.</p>
+            <a href="#" class="btn btn-primary" id="hero-download">احجز طاولتك الآن</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="why">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">لماذا ذوّاق بلس؟</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">نحن نقدم لك تجربة حجز مميزة وسهلة مع مجموعة من الخدمات الاستثنائية التي تجعل تجربتك معنا لا تُنسى</p>
+            <div class="feature-cards">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://zawwaq-gdvyqj.manus.space/assets/icon_fast_booking-D7nQ8Q7x.png" alt="حجز سريع">
+                    <h3 id="feat1-title">حجز في ثوانٍ معدودة</h3>
+                    <p id="feat1-desc">احجز طاولتك في أقل من دقيقة واحدة. واجهة بسيطة وسهلة الاستخدام تجعل عملية الحجز ممتعة وسريعة.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://zawwaq-gdvyqj.manus.space/assets/icon_exclusive_offers-C1XpxAiX.png" alt="عروض">
+                    <h3 id="feat2-title">عروض وخصومات مميزة</h3>
+                    <p id="feat2-desc">استفد من العروض الحصرية والخصومات المتاحة فقط لمستخدمي ذوّاق بلس. وفّر المال واستمتع بأفضل الأطباق.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://zawwaq-gdvyqj.manus.space/assets/icon_reviews-Ceeyt7HY.png" alt="تقييمات">
+                    <h3 id="feat3-title">تقييمات حقيقية من العملاء</h3>
+                    <p id="feat3-desc">اقرأ تقييمات العملاء الحقيقية واختر المطعم المناسب لك بناءً على تجارب الآخرين الموثوقة.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://zawwaq-gdvyqj.manus.space/assets/icon_support-DhVPlNjT.png" alt="دعم">
+                    <h3 id="feat4-title">دعم فني على مدار الساعة</h3>
+                    <p id="feat4-desc">فريق الدعم الفني متاح 24/7 لمساعدتك في أي استفسار أو مشكلة قد تواجهها أثناء استخدام التطبيق.</p>
+                </div>
+            </div>
+            <div class="stats text-center" data-aos="zoom-in">
+                <h2>+10,000 عميل راضٍ</h2>
+                <p id="stats-desc">يستخدمون ذوّاق بلس يومياً</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section class="restaurants" id="restaurants">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">انضم إلى شبكة ذوّاق بلس</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">هل تملك مطعماً أو مقهى؟ انضم إلى شبكة ذوّاق بلس واستفد من منصتنا المتطورة لإدارة الحجوزات وزيادة عدد العملاء. نحن نساعدك على تنمية أعمالك والوصول إلى جمهور أوسع من عشاق الطعام الجيد.</p>
+            <div class="rest-cards">
+                <div class="rest-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-chart-line fa-2x"></i>
+                    <h3 id="rest1-title">زيادة الإيرادات</h3>
+                    <p>اجذب عملاء جدد وزد من إيراداتك بنسبة تصل إلى 40%</p>
+                </div>
+                <div class="rest-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-calendar-alt fa-2x"></i>
+                    <h3 id="rest2-title">إدارة ذكية للحجوزات</h3>
+                    <p>نظام متطور لإدارة الطاولات والأوقات بكفاءة عالية</p>
+                </div>
+                <div class="rest-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-chart-bar fa-2x"></i>
+                    <h3 id="rest3-title">تحليلات مفصلة</h3>
+                    <p>تقارير شاملة عن الأداء وسلوك العملاء</p>
+                </div>
+                <div class="rest-card" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fas fa-star fa-2x"></i>
+                    <h3 id="rest4-title">تحسين التقييمات</h3>
+                    <p>اكسب تقييمات أفضل وثقة أكبر من العملاء</p>
+                </div>
+            </div>
+
+            <div class="dashboard-preview" id="dashboard" data-aos="zoom-in" data-aos-delay="200">
+                <div class="dashboard-header">
+                    <div class="dashboard-title">لوحة التحكم</div>
+                    <div class="dashboard-subtitle">إحصائيات مطعمك</div>
+                </div>
+                <div class="dashboard-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <h4>عميل نشط</h4>
+                        <p>10,000+</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>مطعم ومَقهى شريك</h4>
+                        <p>500+</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-star"></i>
+                        <h4>معدل رضا العملاء</h4>
+                        <p>98%</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-chart-bar"></i>
+                        <h4>حجز شهرياً</h4>
+                        <p>50,000+</p>
+                    </div>
+                </div>
+                <div class="dashboard-chart-container">
+                    <h4 class="chart-title">الحجوزات هذا الأسبوع</h4>
+                    <div class="chart-item" data-percentage="96">
+                        <span class="chart-label">الجمعة</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                    <div class="chart-item" data-percentage="90">
+                        <span class="chart-label">الخميس</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                    <div class="chart-item" data-percentage="88">
+                        <span class="chart-label">الأربعاء</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                    <div class="chart-item" data-percentage="95">
+                        <span class="chart-label">الثلاثاء</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                    <div class="chart-item" data-percentage="78">
+                        <span class="chart-label">الاثنين</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                    <div class="chart-item" data-percentage="92">
+                        <span class="chart-label">الأحد</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                    <div class="chart-item" data-percentage="85">
+                        <span class="chart-label">السبت</span>
+                        <div class="chart-bar"></div>
+                        <span class="chart-value"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                <a href="#contact" class="btn btn-primary">سجل مطعمك الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="steps" id="how">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">كيف يعمل ذوّاق بلس؟</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">ثلاث خطوات بسيطة للحصول على تجربة طعام مثالية</p>
+            <div class="steps-grid">
+                <div class="step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">1</div>
+                    <h3 id="step1-title">ابحث عن المطعم المثالي</h3>
+                    <p id="step1-desc">استخدم محرك البحث المتطور للعثور على المطاعم والمقاهي القريبة منك. فلتر النتائج حسب نوع الطعام، السعر، التقييمات، والمسافة.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">2</div>
+                    <h3 id="step2-title">اختر الوقت والطاولة المناسبة</h3>
+                    <p id="step2-desc">اختر التاريخ والوقت المناسب لك، وحدد عدد الأشخاص. شاهد الطاولات المتاحة واختر المكان الذي يناسبك.</p>
+                </div>
+                <div class="step" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number">3</div>
+                    <h3 id="step3-title">أكد الحجز واستمتع بوجبتك</h3>
+                    <p id="step3-desc">أكد حجزك واحصل على رسالة تأكيد فورية. توجه إلى المطعم في الوقت المحدد واستمتع بتجربة طعام رائعة.</p>
+                </div>
+            </div>
+            <div class="text-center" data-aos="fade-up" data-aos-delay="500">
+                <a href="#" class="btn btn-primary" id="ready-btn">جاهز لتجربة حجز سهلة وسريعة؟</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">الأسئلة الشائعة</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">إجابات على أكثر الأسئلة شيوعاً حول استخدام ذوّاق بلس</p>
+
+            <div class="faq-container">
+                <div class="faq-search" data-aos="fade-up" data-aos-delay="200">
+                    <input type="text" placeholder="ابحث في الأسئلة الشائعة..." id="faq-search-input">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="faq-tabs" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-tab active" data-tab="all">جميع الأسئلة</div>
+                    <div class="faq-tab" data-tab="booking">الحجز</div>
+                    <div class="faq-tab" data-tab="payment">الدفع</div>
+                    <div class="faq-tab" data-tab="account">الحساب</div>
+                    <div class="faq-tab" data-tab="technical">تقني</div>
+                </div>
+
+                <div class="faq-items-wrapper">
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q1">هل التطبيق مجاني؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>نعم، تطبيق ذوّاق بلس مجاني تماماً للتحميل والاستخدام. لا توجد رسوم خفية أو اشتراكات شهرية.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q2">كيف يمكنني إلغاء الحجز؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>يمكنك إلغاء الحجز من خلال التطبيق قبل الموعد بساعة على الأقل.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q3">هل يمكنني تعديل الحجز بعد تأكيده؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>نعم، يمكنك تعديل الحجز قبل الموعد بساعة على الأقل.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q4">كيف أعرف أن الحجز مؤكد؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>بعد تأكيد الحجز، ستتلقى رسالة تأكيد فورية عبر البريد الإلكتروني والتطبيق.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q5">ماذا لو تأخرت عن موعد الحجز؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>في حال التأخير، سيتم إلغاء الحجز تلقائيًا، ويمكنك إعادة الحجز لاحقًا.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q6">هل يمكنني حجز طاولة لنفس اليوم؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>نعم، يمكنك حجز طاولة لنفس اليوم إذا كانت هناك أماكن متاحة.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q7">كيف يمكنني تقييم المطعم؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>بعد الزيارة، يمكنك تقييم المطعم من خلال التطبيق بتقييم من 1 إلى 5 نجوم وكتابة تعليقك.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="payment">
+                        <button>
+                            <span id="faq-q8">ما هي طرق الدفع المتاحة؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>حالياً، الدفع يتم مباشرة في المطعم. نعمل على إضافة خيارات الدفع الإلكتروني قريباً.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="payment">
+                        <button>
+                            <span id="faq-q9">هل يمكنني الدفع في المطعم؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>نعم، جميع الحجوزات تتم بنظام الدفع عند الوصول إلى المطعم.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="account">
+                        <button>
+                            <span id="faq-q10">كيف أقوم بتحديث معلومات حسابي؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>يمكنك تحديث معلومات حسابك من خلال قسم "الإعدادات" في التطبيق.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="technical">
+                        <button>
+                            <span id="faq-q11">التطبيق لا يعمل بشكل صحيح، ماذا أفعل؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>يرجى التأكد من اتصالك بالإنترنت. إذا استمرت المشكلة، يرجى التواصل مع فريق الدعم الفني.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q12">هل يمكنني حجز طاولة لمجموعة كبيرة؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>نعم، يمكنك حجز طاولة لمجموعة كبيرة. يرجى تحديد العدد المطلوب عند الحجز.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="booking">
+                        <button>
+                            <span id="faq-q13">هل يمكنني طلب طاولة بمواصفات خاصة؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>يمكنك إضافة ملاحظات خاصة عند الحجز، وسيقوم المطعم بمحاولة تلبية طلبك قدر الإمكان.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" data-category="account">
+                        <button>
+                            <span id="faq-q14">كيف أحذف حسابي؟</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>لحذف حسابك، يرجى التواصل مع فريق الدعم الفني لتقديم طلب الحذف.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">تواصل معنا</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">نحن هنا للإجابة على جميع استفساراتك ومساعدتك في أي وقت.</p>
+            
+            <div class="contact-content">
+                <div class="contact-form" data-aos="fade-right">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">الموضوع</label>
+                            <input type="text" id="subject" name="subject" placeholder="موضوع الرسالة" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">رسالتك</label>
+                            <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="contact-submit">أرسل الرسالة</button>
+                    </form>
+                </div>
+                <div class="contact-info" data-aos="fade-left">
+                    <h3>معلومات التواصل</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                        <li><i class="fas fa-phone"></i> +966 50 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@dawaqplus.com</li>
+                    </ul>
+                    <div class="social-media">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>D+</span> <span>ذوّاق بلس</span>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#why">المزايا</a></li>
+                        <li><a href="#restaurants">للمطاعم</a></li>
+                        <li><a href="#how">كيف يعمل</a></li>
+                        <li><a href="#faq">الأسئلة</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 ذوّاق بلس. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Modal -->
+    <div id="download-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" id="modal-close">&times;</span>
+            <h2 id="modal-title">حمّل التطبيق الآن</h2>
+            <p>متوفر على:</p>
+            <div class="app-stores">
+                <a href="#" class="app-store-btn"><i class="fab fa-apple"></i> App Store</a>
+                <a href="#" class="app-store-btn"><i class="fab fa-google-play"></i> Google Play</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
